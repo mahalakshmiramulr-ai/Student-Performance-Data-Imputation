@@ -79,7 +79,7 @@ Imputation accuracy was also evaluated by comparing the estimated values with th
 
 ## 9. Google Colab Notebook
 
-[Open Google Colab Notebook]((https://colab.research.google.com/drive/1OIq4s3yKCIpYsozBKqNUXnRvI0TvcV78?usp=sharing))
+[Open Google Colab Notebook](https://colab.research.google.com/drive/1OIq4s3yKCIpYsozBKqNUXnRvI0TvcV78?usp=sharing)
 
 ## 10. Conclusion
 
